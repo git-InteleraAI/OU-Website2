@@ -76,8 +76,8 @@ const Contact = () => {
 
               <h3>Email</h3>
 
-              <a href="mailto:aiicou2024@gmail.com">
-                aiicou2024@gmail.com
+              <a href="mailto:director_CCSCL_OU@osmania.ac.in">
+                director_CCSCL_OU@osmania.ac.in
               </a>
             </article>
 

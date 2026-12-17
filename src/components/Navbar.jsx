@@ -33,14 +33,14 @@ const Navbar = () => {
           Steering Committee
         </NavLink>
 
-        <NavLink
+        {/* <NavLink
           to="/research-consultancy"
           className={({ isActive }) =>
             isActive ? "nav-link active" : "nav-link"
           }
         >
           R&D/Consultancy
-        </NavLink>
+        </NavLink> */}
 
         <NavLink
           to="/activities"
@@ -60,14 +60,14 @@ const Navbar = () => {
           Future Roadmap
         </NavLink>
 
-        <NavLink
+        {/* <NavLink
           to="/publications"
           className={({ isActive }) =>
             isActive ? "nav-link active" : "nav-link"
           }
         >
           Publications
-        </NavLink>
+        </NavLink> */}
 
         <NavLink
           to="/infrastructure"
@@ -78,14 +78,14 @@ const Navbar = () => {
           Infrastructure
         </NavLink>
 
-        <NavLink
+        {/* <NavLink
           to="/team"
           className={({ isActive }) =>
             isActive ? "nav-link active" : "nav-link"
           }
         >
           Team
-        </NavLink>
+        </NavLink> */}
 
         <NavLink
           to="/opportunities"

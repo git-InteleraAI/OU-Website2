@@ -3,8 +3,8 @@ import { useEffect, useState } from "react";
 const images = [
     "/images/slider/OU_eng.png",
     "/images/slider/Technology.png",
-    "/images/slider/PM.png",
-    "/images/slider/Vice.png",
+    //"/images/slider/PM.png",
+    //"/images/slider/Vice.png",
 ];
 
 const ImageSlider = () => {
